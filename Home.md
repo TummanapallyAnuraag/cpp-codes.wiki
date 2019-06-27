@@ -13,3 +13,7 @@ Description about some of the code files
 * `input-output.cpp` 
     - usage of `cin`, `cout`, `cerr`, `clog`
     - `io` is the binary
+
+* `references.cpp`
+    - c++ references basic usage.
+    - `references` is the binary
